@@ -1,0 +1,11 @@
+{
+  "name": "cti-feed-check",
+  "version": "1.0.0",
+  "description": "Audit threat-intelligence feed URLs for availability, freshness and format.",
+  "type": "module",
+  "bin": { "cti-feed-check": "bin/cti-feed-check.js" },
+  "engines": { "node": ">=20.0.0" },
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["cti", "threat-intelligence", "feeds", "osint", "cli"],
+  "license": "MIT"
+}
